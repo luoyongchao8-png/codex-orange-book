@@ -1,0 +1,10 @@
+# 预览图（部署时不需要，几 MB 的 PNG）
+preview-*.png
+
+# 本地服务脚本（不需要部署）
+serve.js
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.log
